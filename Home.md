@@ -28,11 +28,11 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 
 ## Strategy Options
 
-- DSA Course for professional interviewing to tech companies
+- DSA Course for professional interviewing with tech companies
 - Contest Sponsorship for tech companies that use 3rd party recruiter
 - Donations from TOKI alumni
-- Donations from government
-- School Training (B2B DSA Course) for coding school trying to augment their program with DSA course
+- Donations from the government
+- School Training (B2B DSA Course) for coding schools trying to augment their program with DSA course
 - Corporate Training for companies trying to uplevel their team
 - Headhunting for tech companies trying to hire talented people
 - Certification of competitive programming for professional trying to standout of other candidates
