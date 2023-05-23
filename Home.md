@@ -15,7 +15,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 ## Principle
 
 - **Democratization of Access:** We should ensure open access to resources. This means that we should strive to keep as many of our resources as possible free or affordable, and seek to remove barriers to access.
-  - Possible loophole here is to give the service for free, but we sell the implementation (through people and training)
+  - Possible loophole here is to give our products for free (online judge, DSA material), but we sell the implementation (through people and training) for a premium.
 - **Quality and Excellence:** We should commit to maintaining a high standard of quality in all our resources and activities. This includes everything from the problems we pose in contests to the courses we provide.
 - **Community Building and Collaboration:** We should aim to build a strong, supportive community around our platform. This might involve hosting events or forums to facilitate networking and collaboration, and fostering a culture of mutual help and respect among our users.
 - **Transparency and Integrity:** We should operate with transparency and integrity in all our activities. This might involve being open about our operations and finances, treating all our users and partners fairly, and standing up for what we believe in, even when it's difficult.
