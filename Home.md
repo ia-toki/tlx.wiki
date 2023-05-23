@@ -14,7 +14,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 
 ## Principle
 
-- **Democratization of Access:** As you mentioned, a key principle should be ensuring open access to resources. This means that we should strive to keep as many of our resources as possible free or affordable, and seek to remove barriers to access.
+- **Democratization of Access:** We should ensure open access to resources. This means that we should strive to keep as many of our resources as possible free or affordable, and seek to remove barriers to access.
   - Possible loophole here is to give the service for free, but we sell the implementation (through people and training)
 - **Quality and Excellence:** We should commit to maintaining a high standard of quality in all our resources and activities. This includes everything from the problems we pose in contests to the courses we provide.
 - **Community Building and Collaboration:** We should aim to build a strong, supportive community around our platform. This might involve hosting events or forums to facilitate networking and collaboration, and fostering a culture of mutual help and respect among our users.
