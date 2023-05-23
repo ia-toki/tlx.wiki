@@ -28,16 +28,17 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 
 ## Strategy Options
 
-- DSA Course for professional interviewing with tech companies
-- Contest Sponsorship for tech companies that use 3rd party recruiter
+- DSA Course for professional interviewing with tech companies. **North star:** [Algo Expert](https://www.algoexpert.io/)
+- Contest Sponsorship for tech companies that use 3rd party recruiter. **North star:** [LeetCode](https://leetcode.com/contest/), [Topcoder](https://www.topcoder.com/talent/compete/)
 - Donations from TOKI alumni
 - Donations from the government
-- School Training (B2B DSA Course) for coding schools trying to augment their program with DSA course
-- Corporate Training for companies trying to uplevel their team
-- Headhunting for tech companies trying to hire talented people
-- Certification of competitive programming for professional trying to standout of other candidates
-- Company Screener for tech companies
-- Man-month rental for tech companies trying to outsource their engineer
+- School Training (B2B DSA Course) for coding schools trying to augment their program with DSA course. **North star:** ??
+- Corporate Training for companies trying to uplevel their team. **North star:** ??
+- Headhunting for tech companies trying to hire talented people. We could focus on CTO and senior engineer level. **North star:** Michael Page
+- Headhunting for tech companies trying to hire remote talented people. **North star:** [Toptal](https://www.toptal.com/), [Turing](https://www.turing.com/jobs)
+- Certification of competitive programming for professionals trying to stand out from other candidates. **North star:** AWS Certification
+- Company Screener for tech companies. **North star:** [Hacker Rank](https://www.hackerrank.com/)
+- Man-month rental for tech companies trying to outsource their engineer. **North star:** [Icehouse](https://icehousecorp.com/), [ThoughtWorks](https://www.thoughtworks.com/)
 
 
 
