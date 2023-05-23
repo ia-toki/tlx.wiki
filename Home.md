@@ -23,7 +23,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 
 ## Current Strategy
 
-- We'll try all strategy options (try all business model, with their existing customer persona, and existing channel we know) for 3 months.
+- We'll try all strategy options (try all business model, with their existing customer persona, and existing channel we know) that we can try in the next 3 months. Refer to [Q2 2023 Strategy](https://github.com/ia-toki/tlx/wiki/Q2-2023-Roadmap) for details of what we should try.
 - We then evaluate the viability, scalability and operationability of the options. We want the one with least amount of operation, but also doesn't violate our guiding principle.
 
 ## Strategy Options
