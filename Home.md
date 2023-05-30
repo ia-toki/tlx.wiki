@@ -30,7 +30,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 ## Strategy Options
 
 - DSA Course for professional interviewing with tech companies. **North star:** [Algo Expert](https://www.algoexpert.io/)
-- Contest Sponsorship for tech companies that use 3rd party recruiter. **North star:** [LeetCode](https://leetcode.com/contest/), [Topcoder](https://www.topcoder.com/talent/compete/)
+- Contest Sponsorship for tech companies that use 3rd party recruiter. **North star:** [LeetCode](https://leetcode.com/contest/), [Topcoder](https://www.topcoder.com/talent/compete/), [Kattis](https://open.kattis.com/jobs)
 - Donations from TOKI alumni
 - Donations from the government. **North star:** [Startup Studio Indonesia](https://startupstudio.id/)
 - B2B DSA Course for online learning course trying to augment their program with DSA course. **North star:** ??
