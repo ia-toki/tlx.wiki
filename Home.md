@@ -36,7 +36,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 - B2B DSA Course for online learning course trying to augment their program with DSA course. **North star:** ??
 - Corporate Training for companies trying to uplevel their team. **North star:** [Startup Studio Indonesia](https://startupstudio.id/)
 - Headhunting for tech companies trying to hire talented people. We could focus on CTO and senior engineer level. **North star:** Michael Page
-- Headhunting for tech companies trying to hire remote talented people. **North star:** [Toptal](https://www.toptal.com/), [Turing](https://www.turing.com/jobs)
+- Headhunting for tech companies trying to hire remote talented people. **North star:** [Toptal](https://www.toptal.com/), [Turing](https://www.turing.com/jobs), [Workfall](https://www.workfall.com/partner/signup), [Noxx](https://noxx.xyz/)
 - Certification of competitive programming for professionals trying to stand out from other candidates. **North star:** [AWS Certification](https://aws.amazon.com/certification/)
 - Company Screener for tech companies. **North star:** [Hacker Rank](https://www.hackerrank.com/)
 - Man-month rental for tech companies trying to outsource their engineer. **North star:** [Icehouse](https://icehousecorp.com/), [ThoughtWorks](https://www.thoughtworks.com/)
