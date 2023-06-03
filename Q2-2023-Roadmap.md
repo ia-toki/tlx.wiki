@@ -9,7 +9,7 @@ But we're going to try the one with the lowest-hanging fruits, which are:
 - Donations from the government
 - School Training (B2B DSA Course) for coding schools trying to augment their program with DSA course
 
-| Strategy                         | Current Problem      | Target                                                                        | What we're trying to achieve                                                                                                                               |
+| Strategy                         | Current Problem      | Target                                                                        | What we're trying to achieve by Q2-Q3 2023                                                                                                                               |
 |----------------------------------|----------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | DSA Course                       | No discovery channel | Landing page for discovery                                                    | Trying to gauge interest in paid DSA course                                                                                                                |
 | Contest Sponsorship              | No sponsor, No lead  | get 150 leads per contest, get 3 companies to sponsor                         | Trying to get enough lead to get sponsor, Trying to understand companies motivation to sponsor, Trying to gauge current lead whether they're work eligible |
