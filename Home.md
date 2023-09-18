@@ -33,7 +33,7 @@ Our long-term goal is to ensure the sustainability and expansion of our platform
 - Contest Sponsorship for tech companies that use 3rd party recruiter. **North star:** [LeetCode](https://leetcode.com/contest/), [Topcoder](https://www.topcoder.com/talent/compete/), [Kattis](https://open.kattis.com/jobs)
 - Donations from TOKI alumni, **North star:** [USACO](https://usaco.guide/)
 - Donations from the government. **North star:** [Startup Studio Indonesia](https://startupstudio.id/)
-- B2B DSA Course for online learning course trying to augment their program with DSA course. **North star:** ??
+- B2B DSA Course for online learning education companies trying to augment their program. **North star:** [Maven](https://maven.com/)
 - Corporate Training for companies trying to uplevel their team. **North star:** [Startup Studio Indonesia](https://startupstudio.id/)
 - Headhunting for tech companies trying to hire talented people. We could focus on CTO and senior engineer level. **North star:** Michael Page
 - Headhunting for tech companies trying to hire remote talented people. **North star:** [Toptal](https://www.toptal.com/), [Turing](https://www.turing.com/jobs), [Workfall](https://www.workfall.com/partner/signup), [Noxx](https://noxx.xyz/)
