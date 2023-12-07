@@ -30,5 +30,5 @@ Here are the roadmap priorities. We probably won't achieve everything by Q1 2024
 - Migrate [Kujawab](https://www.kujawab.com/) into TLX
 
 ## Later
-- AI to give hints
-- Better home page to guide "pick up where you left." A'la LeetCode
+- AI assistant to give hints during the course completion. Success is measured through a higher course completion rate, with comprehension (final test) as a guardrail.
+- Better home page to guide "resume where you left"
