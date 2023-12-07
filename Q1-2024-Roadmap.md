@@ -23,7 +23,7 @@ Here are the roadmap priorities. We probably won't achieve everything by Q1 2024
 ## Now
 - Update course UI
 - Update task UI
-- New course content that's more beginner-friendly (lower entry bar) and has better progression
+- New course content that's more beginner-friendly (lower entry bar) and has better progression, measured through course completion rate
 
 ## Next
 - SEO-friendly forum so people can find problem discussions through search engine
